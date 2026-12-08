@@ -18,3 +18,9 @@ spacy = ">=3.8.16,<4"
 spacy-model-en_core_web_sm = "*"
 spacy-model-en_core_web_lg = "*"
 datasets = ">=5.2.0,<6"
+
+[pypi-options]
+index-url = "https://download.pytorch.org/whl/rocm7.2"
+
+[pypi-dependencies]
+torch = "*"
